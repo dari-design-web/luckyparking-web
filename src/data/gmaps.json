@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-01T12:35:00+08:00",
+ "asOf": "2026-12-03T14:55:00+08:00",
  "note": "由 Claude 在 Google 地圖逐筆讀取（cid 對應的地點）",
  "lots": {
   "rongxing": {
@@ -249,10 +249,10 @@
   "yangguang": {
    "cid": "16878908860400162840",
    "gname": "大日-新店區陽光段平面停車場",
-   "web": "https://www.parkinginfo.ntpc.gov.tw/parkinginfo/public/?parkinglotid=060160",
+   "web": "https://www.dari.com.tw/parking.html?s=yangguang",
    "edits": {
     "web": {
-     "status": "待處理",
+     "status": "已接受",
      "date": "11月24日"
     },
     "name": {
@@ -326,7 +326,7 @@
   "ruifang-back": {
    "cid": "5092021870283042932",
    "gname": "大日-瑞芳區後火車站臨時平面停車場",
-   "web": "",
+   "web": "https://www.dari.com.tw/parking.html?s=ruifang-back",
    "edits": {
     "web": {
      "status": "待處理",
@@ -371,10 +371,10 @@
   "tyc-youth": {
    "cid": "10820708545655388301",
    "gname": "大日-桃園市八德北區青少年活動中心地下停車場",
-   "web": "",
+   "web": "https://www.dari.com.tw/parking.html?s=tyc-youth",
    "edits": {
     "web": {
-     "status": "待處理",
+     "status": "已接受",
      "date": "11月24日"
     },
     "name": {
@@ -401,7 +401,7 @@
   "xinguang": {
    "cid": "8888572404803922562",
    "gname": "大日-新光國際金融中心停車場",
-   "web": "",
+   "web": "https://www.dari.com.tw/parking.html?s=xinguang",
    "edits": {
     "web": {
      "status": "待處理",
@@ -494,10 +494,10 @@
   "xinwu": {
    "cid": "8894223948509403547",
    "gname": "千斗-新北市五股區新五平面停車場",
-   "web": "",
+   "web": "https://www.dari.com.tw/parking.html?s=xinwu",
    "edits": {
     "web": {
-     "status": "待處理",
+     "status": "已接受",
      "date": "11月24日"
     }
    }
@@ -505,10 +505,10 @@
   "shuidui": {
    "cid": "4677177246222186538",
    "gname": "千斗-水碓三路平面停車場",
-   "web": "",
+   "web": "https://www.dari.com.tw/parking.html?s=shuidui",
    "edits": {
     "web": {
-     "status": "待處理",
+     "status": "已接受",
      "date": "11月24日"
     }
    }
@@ -516,10 +516,10 @@
   "hean": {
    "cid": "3391088400906895363",
    "gname": "千斗-新北市板橋區合安路停車場",
-   "web": "",
+   "web": "https://www.dari.com.tw/parking.html?s=hean",
    "edits": {
     "web": {
-     "status": "待處理",
+     "status": "已接受",
      "date": "11月24日"
     }
    }
@@ -542,10 +542,10 @@
   "yonghe": {
    "cid": "3852742660895654418",
    "gname": "千斗-雍和台北園區停車場",
-   "web": "",
+   "web": "https://www.dari.com.tw/parking.html?s=yonghe",
    "edits": {
     "web": {
-     "status": "待處理",
+     "status": "已接受",
      "date": "11月24日"
     },
     "name": {
@@ -574,7 +574,7 @@
   "fengshu": {
    "cid": "1611989554269208419",
    "gname": "千斗-新北市泰山區楓樹腳公園地下停車場",
-   "web": "",
+   "web": "https://www.dari.com.tw/parking.html?s=fengshu",
    "edits": {
     "web": {
      "status": "待處理",
@@ -590,5 +590,5 @@
    "edits": {}
   }
  },
- "editsAsOf": "2026-12-01T12:20:00+08:00"
+ "editsAsOf": "2026-12-03T14:40:00+08:00"
 }
